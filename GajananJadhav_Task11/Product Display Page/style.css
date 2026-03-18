@@ -1,0 +1,187 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f5f5f5;
+}
+
+/* HEADER */
+
+.container{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:20px 60px;
+background:white;
+}
+
+.logo span{
+color:orange;
+}
+
+.menu ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+.menu ul li{
+position:relative;
+cursor:pointer;
+}
+
+.menu ul li a{
+text-decoration:none;
+color:#333;
+}
+
+.dropdown ul{
+position:absolute;
+top:25px;
+background:white;
+list-style:none;
+padding:10px;
+display:none;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.dropdown:hover ul{
+display:block;
+}
+
+.dropdown ul li{
+padding:5px 10px;
+}
+
+.searchbar input{
+padding:8px 12px;
+border-radius:20px;
+border:1px solid #ccc;
+}
+
+.cart{
+text-decoration:none;
+color:black;
+}
+
+.user{
+text-decoration:none;
+font-size:18px;
+}
+
+
+/* PRODUCT SECTION */
+
+.product-section{
+padding:60px 80px;
+}
+
+.product-container{
+display:flex;
+gap:60px;
+align-items:center;
+justify-content:center;
+}
+
+/* IMAGE */
+
+.product-image img{
+width:420px;
+}
+
+/* DETAILS */
+
+.product-details{
+max-width:500px;
+}
+
+.product-details h1{
+font-size:28px;
+margin-bottom:15px;
+}
+
+.description{
+color:#666;
+line-height:1.6;
+margin-bottom:20px;
+}
+
+.price-box{
+display:flex;
+gap:30px;
+align-items:center;
+margin-bottom:20px;
+}
+
+.price{
+color:#2b6ef2;
+font-size:28px;
+}
+
+.save{
+color:green;
+font-weight:bold;
+}
+
+.cart-section{
+display:flex;
+gap:15px;
+}
+
+.cart-section select{
+padding:8px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.cart-btn{
+background:#ff8a00;
+border:none;
+padding:12px 30px;
+color:white;
+font-weight:bold;
+border-radius:6px;
+cursor:pointer;
+}
+
+
+/* GALLERY */
+
+.gallery{
+display:flex;
+gap:20px;
+margin-top:40px;
+justify-content:space-evenly;
+align-items: center;
+}
+
+.gallery img{
+width:120px;
+background:white;
+padding:10px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+cursor:pointer;
+}
+
+.logo h2{
+    color: orange;
+}
+
+.logo span{
+    color: #2b6ef2;
+}
+
+.path a{
+    text-decoration: none;
+    color: #333;
+}
+
+.path{
+    margin-top: 2rem;
+    
+}
